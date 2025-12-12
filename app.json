@@ -1,19 +1,18 @@
 {
   "expo": {
-    "name": "APC-PartyConnect",
-    "slug": "APC-PartyConnect",
+    "name": "APC PartyConnect",
+    "slug": "apc-partyconnect",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "icon": "./assets/images/apc-logo.png",
+    "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#006633"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.apc-partyconnect"
     },
     "android": {
       "adaptiveIcon": {
